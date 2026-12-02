@@ -1,0 +1,25 @@
+
+.reveal {
+  font-family: Arial, sans-serif;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #263b5a;
+  text-transform: none;
+}
+
+.reveal p,
+.reveal li {
+  font-size: 0.8em;
+}
+
+.reveal ul {
+  display: inline-block;
+  text-align: left;
+}
+
+.reveal section {
+  text-align: center;
+}
