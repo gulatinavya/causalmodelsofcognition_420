@@ -1,18 +1,31 @@
 
 .reveal {
   font-family: Arial, sans-serif;
+  color: #263238;
 }
 
-.reveal h1,
-.reveal h2,
+.reveal h1 {
+  font-size: 2.2em;
+  color: #172D4D;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.reveal h2 {
+  font-size: 1.6em;
+  color: #244B70;
+  text-transform: none;
+}
+
 .reveal h3 {
-  color: #263b5a;
+  color: #477A91;
   text-transform: none;
 }
 
 .reveal p,
 .reveal li {
   font-size: 0.8em;
+  line-height: 1.5;
 }
 
 .reveal ul {
@@ -22,4 +35,12 @@
 
 .reveal section {
   text-align: center;
+}
+
+.reveal .slides section {
+  padding: 20px;
+}
+
+.reveal strong {
+  color: #244B70;
 }
